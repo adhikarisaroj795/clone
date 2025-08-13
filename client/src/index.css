@@ -1,0 +1,27 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Google Sans", Roboto, Arial, sans-serif;
+  color: rgb(95, 99, 104);
+  background-color: #fff;
+  width: 100%;
+}
+html {
+  scroll-behavior: smooth;
+}
+a {
+  text-decoration: none;
+}
+ul li {
+  list-style: none;
+  list-style-type: none;
+}
+
+.container {
+  max-width: 1300px;
+  padding-inline: 20px;
+  margin: 0 auto;
+}

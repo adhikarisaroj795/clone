@@ -1,0 +1,154 @@
+.app-card-wrapper {
+  padding: 12px;
+  border-radius: 8px;
+  transition: 0.3s ease-in-out;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.app-card-wrapper:hover {
+  background-color: #eee;
+}
+
+.appcard-image img {
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+.appcard-image {
+  width: 100%;
+  max-width: 416px;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  /* width: 416px; */
+  /* height: 234px; */
+}
+.appcard-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.appcard-bottom {
+  display: flex;
+  gap: 16px;
+  margin: 16px 0;
+  flex-wrap: wrap;
+}
+
+.app-card-left {
+  border-radius: 12px;
+  border-width: 0;
+  box-shadow: 0 1px 2px 0 rgba(60, 64, 67, 0.3),
+    0 1px 3px 1px rgba(60, 64, 67, 0.15);
+  height: 56px;
+  width: 56px;
+  flex-shrink: 0;
+}
+.app-card-left img {
+  border-radius: 12px;
+  border-width: 0;
+  box-shadow: 0 1px 2px 0 rgba(60, 64, 67, 0.3),
+    0 1px 3px 1px rgba(60, 64, 67, 0.15);
+  height: 56px;
+  width: 56px;
+  flex-shrink: 0;
+}
+.app-card-left img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.card-heading {
+  font-size: 16px;
+  line-height: 1.5rem;
+  font-weight: 900;
+  letter-spacing: 0;
+  fill: rgb(32, 33, 36);
+  color: #202124;
+  font-family: "Roboto", Helvetica, Arial, sans-serif;
+}
+
+.card-subheading,
+.card-rating {
+  font-size: 14px;
+  line-height: 1.25rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  fill: rgb(95, 99, 104);
+  color: rgb(95, 99, 104);
+  font-weight: 600;
+}
+
+.star-icon {
+  font-size: 0.55rem;
+  line-height: 1;
+  color: rgb(95, 99, 104);
+
+  color: #5f6368;
+  display: flex;
+}
+
+.rating-holder {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Media Queries for smaller devices */
+/* @media (max-width: 768px) {
+  .appcard-image {
+    max-width: 100%;
+  }
+
+  .appcard-bottom {
+    flex-direction: row;
+  }
+
+  .card-heading {
+    font-size: 14px;
+  }
+
+  .card-subheading,
+  .card-rating {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .app-card-wrapper {
+    padding: 8px;
+  }
+
+  .appcard-bottom {
+    align-items: flex-start;
+  }
+
+  .app-card-left {
+    height: 48px;
+    width: 48px;
+  }
+
+  .card-heading {
+    font-size: 13px;
+  }
+} */
+
+.installbutton {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+.installbutton a {
+  background-color: none;
+  background: none;
+  border: none;
+  outline: none;
+  font-size: 1.2rem;
+  color: #01875f;
+}
+.installbutton a:hover {
+  text-decoration: underline;
+  color: #016f4c;
+}
