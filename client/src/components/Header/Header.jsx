@@ -1,5 +1,5 @@
 import React from "react";
-import "./Header.css";
+import "./header.css";
 import { IoMdSearch } from "react-icons/io";
 import { IoMdHelpCircleOutline } from "react-icons/io";
 
